@@ -1,5 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>专业博客从0开始</title><link>https://blog.00002000.xyz</link><description>我就像一滴大海中的水，大千世界的一个电子，哪里都有我，哪里都没有我。</description><copyright>专业博客从0开始</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://blog.00002000.xyz/logo.svg</url><title>avatar</title><link>https://blog.00002000.xyz</link></image><lastBuildDate>Thu, 04 Jun 2026 07:34:23 +0000</lastBuildDate><managingEditor>专业博客从0开始</managingEditor><ttl>60</ttl><webMaster>专业博客从0开始</webMaster><item><title>Excel王炸组合：UNIQUE+SUMIF，几千行数据一键自动分类汇总，告别手动筛选、数据透视表</title><link>https://blog.00002000.xyz/post/115.html</link><description>## 前言
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>专业博客从0开始</title><link>https://blog.00002000.xyz</link><description>我就像一滴大海中的水，大千世界的一个电子，哪里都有我，哪里都没有我。</description><copyright>专业博客从0开始</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://blog.00002000.xyz/logo.svg</url><title>avatar</title><link>https://blog.00002000.xyz</link></image><lastBuildDate>Mon, 30 Nov 2026 01:16:35 +0000</lastBuildDate><managingEditor>专业博客从0开始</managingEditor><ttl>60</ttl><webMaster>专业博客从0开始</webMaster><item><title>Git 中文乱码解决方案（git status / git log 通用）</title><link>https://blog.00002000.xyz/post/118.html</link><description>&gt; 现象：`git status` 中文文件名变成 `\344\270\255` 这类八进制转义；`git log` 提交备注中文乱码、方框问号。</description><guid isPermaLink="true">https://blog.00002000.xyz/post/118.html</guid><pubDate>Mon, 30 Nov 2026 00:58:37 +0000</pubDate></item><item><title>1998年至今美联储联邦基金利率变化与同期金价（美元/盎司）走势对比</title><link>https://blog.00002000.xyz/post/117.html</link><description>**1998年至今美联储联邦基金利率变化与同期金价（美元/盎司）走势对比**
+
+### 1. 美联储利率主要阶段（1998–2026）
+
+| 时期 | 利率变化 | 大致水平 | 主要背景 |
+|------|----------|----------|----------|
+| **1998–2000** | 先降后升 | 从约5.5%降至4.75%，再升至6.5% | 亚洲金融危机后降息，随后互联网泡沫期加息 |
+| **2001–2003** | 大幅降息 | 从6.5%降至1% | 互联网泡沫破裂 + 9/11 |
+| **2004–2006** | 渐进加息 | 从1%升至5.25% | 经济复苏 |
+| **2007–2008** | 大幅降息 | 从5.25%降至0–0.25% | 次贷危机与金融危机 |
+| **2009–2015** | 接近零利率 | 0–0.25% | 后危机量化宽松（QE）时代 |
+| **2015–2018** | 缓慢加息 | 从0.25%升至2.25–2.50% | 经济正常化 |
+| **2019–2020** | 降息至零 | 降至0–0.25% | 贸易摩擦 + 新冠疫情 |
+| **2022–2023** | 激进加息 | 从0.25%升至**5.25–5.50%** | 应对高通胀（最快加息周期之一） |
+| **2024–2025** | 降息 | 降至约3.50–3.75% | 通胀回落 |
+| **2026年9月至今** | 小幅加息后维持 | **3.75–4.00%**（当前有效利率约3.88%） | 政策微调 |
+
+**当前（2026年11月）**：目标区间 **3.75%–4.00%**。</description><guid isPermaLink="true">https://blog.00002000.xyz/post/117.html</guid><pubDate>Tue, 24 Nov 2026 14:40:33 +0000</pubDate></item><item><title>近10年美元利率变化</title><link>https://blog.00002000.xyz/post/116.html</link><description>**近10年（约2016年11月至2026年11月）美元利率（主要指美联储联邦基金利率目标区间）变化如下：**
+
+### 整体轨迹概览
+- **起点（2016年底）**：约0.50%–0.75%（从2015年底开始缓慢加息）。</description><guid isPermaLink="true">https://blog.00002000.xyz/post/116.html</guid><pubDate>Tue, 24 Nov 2026 14:36:49 +0000</pubDate></item><item><title>Excel王炸组合：UNIQUE+SUMIF，几千行数据一键自动分类汇总，告别手动筛选、数据透视表</title><link>https://blog.00002000.xyz/post/115.html</link><description>## 前言
 日常做台账、进销存、销售统计、物料对账时，经常遇到：A列品名/供应商重复几十上百次，B列是数量/金额，需要**提取所有不重复名称+自动汇总同类合计**。</description><guid isPermaLink="true">https://blog.00002000.xyz/post/115.html</guid><pubDate>Thu, 04 Jun 2026 07:33:53 +0000</pubDate></item><item><title>新旧版GAP对比</title><link>https://blog.00002000.xyz/post/114.html</link><description>### 一、总则部分
 
 1. ​**立法目的**​：
